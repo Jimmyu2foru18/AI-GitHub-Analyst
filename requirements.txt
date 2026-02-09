@@ -1,0 +1,7 @@
+dspy-ai
+streamlit
+pygithub
+chromadb
+python-dotenv
+ruff
+black
